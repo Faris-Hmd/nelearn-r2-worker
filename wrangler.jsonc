@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nelearn-r2",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-14",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "vars": {
+    "SUPABASE_URL": "https://yqoxoutzebnznwriicti.supabase.co",
+    "SUPABASE_ANON_KEY": "sb_publishable_MFDAY33zkhgY-LdVA9bRLg_gRPkKQob"
+  },
+  "r2_buckets": [
+    {
+      "binding": "SUBMISSIONS_BUCKET",
+      "bucket_name": "nilearn-submissions"
+    },
+    {
+      "binding": "PUBLIC_BUCKET",
+      "bucket_name": "neelain-courses"
+    }
+  ]
+}

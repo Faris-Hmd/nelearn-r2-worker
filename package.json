@@ -1,0 +1,12 @@
+{
+  "name": "nelearn-r2-worker",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "types": "wrangler types",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  }
+}
